@@ -1,1 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Green Plots, Aliganj (Demo project)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p>Demo project</p>
+    <h1>Residential plots in Aliganj, Lucknow</h1>
+    <p class="price">Price from ₹25 lakh*</p>
+    <a class="btn" href="#enquire">Enquire Now</a>
+  </header>
 
+  <main>
+    <section>
+      <h2>Highlights</h2>
+      <ul class="highlights">
+        <li>Plot sizes from 1000 to 2400 sq ft</li>
+        <li>30 ft wide internal roads</li>
+        <li>Gated entry and street lights</li>
+        <li>Park and water supply</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Location</h2>
+      <p>Aliganj, Lucknow. Exact site location is a placeholder.</p>
+      <iframe title="Map of Aliganj, Lucknow" loading="lazy"
+        src="https://maps.google.com/maps?q=Aliganj%2C%20Lucknow&output=embed"></iframe>
+    </section>
+
+    <section>
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <img src="https://placehold.co/600x400?text=Entry+Gate" alt="Entry gate placeholder" width="600" height="400">
+        <img src="https://placehold.co/600x400?text=Roads" alt="Internal road placeholder" width="600" height="400">
+        <img src="https://placehold.co/600x400?text=Park" alt="Park placeholder" width="600" height="400">
+        <img src="https://placehold.co/600x400?text=Site+Plan" alt="Site plan placeholder" width="600" height="400">
+      </div>
+    </section>
+
+    <section>
+      <h2>FAQ</h2>
+      <details>
+        <summary>What plot sizes are available?</summary>
+        <p>Sample sizes are 1000, 1500 and 2400 sq ft.</p>
+      </details>
+      <details>
+        <summary>Is a bank loan available?</summary>
+        <p>This is a demo page, so loan details are placeholders.</p>
+      </details>
+      <details>
+        <summary>Can I visit the site?</summary>
+        <p>Send an enquiry to request a visit.</p>
+      </details>
+    </section>
+
+    <section id="enquire">
+      <h2>Send an enquiry</h2>
+      <form id="enquiry" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" autocomplete="name" required>
+
+        <label for="phone">Mobile number</label>
+        <input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national" required>
+
+        <label for="budget">Budget</label>
+        <select id="budget" name="budget" required>
+          <option value="">Select budget</option>
+          <option>₹25–35 lakh</option>
+          <option>₹35–50 lakh</option>
+          <option>Above ₹50 lakh</option>
+        </select>
+
+        <button class="btn" type="submit">Send enquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>*Placeholder price. Demo page for a trial task.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
